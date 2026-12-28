@@ -1,0 +1,19 @@
+# Build output
+.gradle/
+build/
+.kotlin/
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Signing
+*.jks
+*.keystore
+*.p12
+*.b64.txt
+
+# Built APKs belong on the Releases page
+*.apk
